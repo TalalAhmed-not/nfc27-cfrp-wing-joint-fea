@@ -124,10 +124,38 @@
 
 ---
 
-## 3. Humanitarian Aid Prototype UAV (NFC 27) & Two-Stage Fowler Flap
+## 3. Humanitarian Aid Prototype UAV (NFC 27) — Full-Airframe Structures
 
-- **9-Engineer Sprint to Production:** Directed cloud-synced Fusion 360 master assembly (`Assembly v118`) and full-airframe **ANSYS Static Structural & ACP** fiberglass-over-15 mm-foam monocoque shell analysis (`130 N`/wing, `60 N`/horizontal stab, `20 N` vertical tail), delivering production drawings on schedule in **6 weeks** (June 10, 2026 manufacturing launch).
-- **Two-Stage Fowler Flap & Aileron Architecture:** Led parametric wing and control-surface CAD evolution from early single-track prototypes (`Step 02`) to a two-stage Fowler flap + aileron layout (`Step 06`) with underside roller brackets tuned for low drag and field maintainability.
+### Program Scope & Engineering Leadership
+- **Role:** **Lead Structural Engineer** (Team of **9** engineers, Neues Fliegen e.V., HAW Hamburg)
+- **Schedule:** **1.5-month sprint** delivering production-ready CAD, drawings, and verified FEA on schedule for the **June 10, 2026 manufacturing kickoff**.
+- **CAD Governance:** Managed the cloud-synced **Autodesk Fusion 360** master assembly (**`Assembly v118`**) and live BOM across all 9 engineers, integrating avionics & propulsion packaging (**Cube Orange**, **Here4 GPS**, **TBS Lucid ESC**).
+- **Monocoque Foam-Shell Architecture:** Replaced conventional internal fuselage ribs with a **15 mm high-density foam monocoque shell** skinned in custom fiberglass layups to maximize payload volume, cut part count, and accelerate composite manufacturing.
+
+### Full-Airframe Composite FEA Specification (ANSYS 2026 R1 Static + ACP)
+
+| Subsystem / Parameter | Engineering Specification |
+| :--- | :--- |
+| **Analysis Workflow** | **ANSYS Mechanical 2026 R1 Static Structural** + **ANSYS ACP** (Composite Pre/Post) |
+| **Shell Construction** | `15 mm` high-density foam core + custom fiberglass composite skins (monocoque shell) |
+| **Main Wing Load** | `130 N` per main wing |
+| **Horizontal Stabilizer Load** | `60 N` per horizontal stabilizer half |
+| **Vertical Tail Side Load** | `20 N` side load |
+| **Composite Failure Criteria** | **ACP Inverse Reserve Factor (IRF)** & **Layer-0 stress** evaluation |
+| **Master CAD & Subsystems** | `Assembly v118` (Fusion 360) — Horizontal stabilizer, vertical stabilizer, wing Prot-2 structure, heat-insert hinge brackets |
+
+### Subsystem Documentation Checklist
+| Subsystem / Artifact | Status |
+| :--- | :--- |
+| **Full Airframe Cutaway & Master Assembly (`v118`)** | Documented in Notion portfolio (`UAV_13`, `UAV_14`) — *pending manual export from Notion signed-in file blocks* |
+| **Empennage & Wing CAD (`H-Stab`, `V-Stab`, `Wing Prot-2`, Heat-Insert Hinge Brackets)** | Documented in Notion portfolio (`UAV_15`–`UAV_18`) — *pending manual export from Notion* |
+| **ANSYS 15 mm Foam Loads, ACP IRF & Layer-0 Stress Contours** | Documented in Notion portfolio (`UAV_19`–`UAV_21`) — *pending manual export from Notion* |
+
+---
+
+## 4. Two-Stage Fowler Flap & Aileron Architecture
+
+- **Parametric CAD Evolution:** Led wing and control-surface CAD evolution from early single-track Fowler flap prototypes (`Step 02`) through track fairings, revolute drive, COTS rollers, and mirrored port/starboard assemblies to the current **two-stage Fowler flap & aileron** layout (`Step 06`) with underside roller brackets tuned for low drag and field maintainability.
 
 <table>
   <tr>
