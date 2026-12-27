@@ -129,6 +129,29 @@
 - **9-Engineer Sprint to Production:** Directed cloud-synced Fusion 360 master assembly (`Assembly v118`) and full-airframe **ANSYS Static Structural & ACP** fiberglass-over-15 mm-foam monocoque shell analysis (`130 N`/wing, `60 N`/horizontal stab, `20 N` vertical tail), delivering production drawings on schedule in **6 weeks** (June 10, 2026 manufacturing launch).
 - **Two-Stage Fowler Flap & Aileron Architecture:** Led parametric wing and control-surface CAD evolution from early single-track prototypes (`Step 02`) to a two-stage Fowler flap + aileron layout (`Step 06`) with underside roller brackets tuned for low drag and field maintainability.
 
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/01_Wing_Aileron_Isometric.png" alt="Wing and Aileron Isometric" /><br/>
+      <sub><b>Wing & Aileron Isometric Assembly</b> — Parametric rib/spar & control-surface layout.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/04_Brackets_Rollers_Underside_Detail.png" alt="Brackets and Rollers Underside Detail" /><br/>
+      <sub><b>Underside Roller Brackets</b> — Low-drag flap track & roller packaging detail.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/Step02_Early_FowlerFlap_Tracks_Prototype.png" alt="Early Fowler Flap Prototype" /><br/>
+      <sub><b>Step 02</b> — Early single-track Fowler flap prototype.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/Step06_Final_TwoStageFlap_Aileron_Current.png" alt="Final Two-Stage Flap and Aileron" /><br/>
+      <sub><b>Step 06</b> — Current two-stage Fowler flap & aileron architecture.</sub>
+    </td>
+  </tr>
+</table>
+
 ---
 
 <p align="center">
